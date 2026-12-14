@@ -3,20 +3,136 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>sona</title>
+<title>sona - iPhoneで撮った演奏動画の音を整えるアプリ（ノイズ除去・EQ・リバーブ）</title>
+<meta name="description" content="sona は、iPhone で撮った弾いてみた・歌ってみた・弾き語りの動画の音を、ノイズ除去・EQ・コンプレッサー・リバーブで整えて、投稿向けの音量で書き出す無料アプリです。パソコンも音楽ソフトもいりません。">
+<link rel="canonical" href="https://atsuki02.github.io/sona-support/">
+<link rel="alternate" hreflang="ja" href="https://atsuki02.github.io/sona-support/">
+<link rel="alternate" hreflang="en" href="https://atsuki02.github.io/sona-support/en.html">
+<link rel="alternate" hreflang="x-default" href="https://atsuki02.github.io/sona-support/en.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="sona - 演奏動画の音を、iPhoneだけで整える">
+<meta property="og:description" content="部屋の雑音・ハム音・音割れを減らし、YouTube / Instagram / TikTok 向けの音量で書き出せる無料の iPhone アプリ。">
+<meta property="og:url" content="https://atsuki02.github.io/sona-support/">
+<meta property="og:image" content="https://atsuki02.github.io/sona-support/img/ja-01-hero.jpg">
+<meta name="apple-itunes-app" content="app-id=6834626508">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "sona",
+  "alternateName": "sona - 演奏動画の音を整える",
+  "operatingSystem": "iOS 18.0 以降（iPhone）",
+  "applicationCategory": "MultimediaApplication",
+  "description": "iPhone で撮った演奏動画の音を、ノイズ除去・EQ・コンプレッサー・リバーブ・音割れ防止で整え、投稿向けの音量で書き出すアプリ。処理はすべて端末内。",
+  "url": "https://atsuki02.github.io/sona-support/",
+  "downloadUrl": "https://apps.apple.com/jp/app/id6834626508",
+  "inLanguage": ["ja", "en"],
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" },
+  "author": { "@type": "Person", "name": "Atsuki Kitada" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "iPhone で撮った弾いてみた動画の音を良くするにはどうすればいいですか？",
+     "acceptedAnswer": {"@type": "Answer", "text": "sona で動画を読み込み、「ノイズを軽減」で部屋の雑音やハム音を減らし、「音を整える」で EQ・コンプレッサー・リバーブを調整してから、投稿先を選んで書き出します。パソコンや音楽ソフトは不要です。"}},
+    {"@type": "Question", "name": "演奏動画のエアコンの音やハム音（ブーン音）は消せますか？",
+     "acceptedAnswer": {"@type": "Answer", "text": "sona の「ノイズを軽減」で、エアコンなどの一定の雑音と、電源の 50 / 60 Hz のハム音を減らせます。強さはスライダーで調整できます。"}},
+    {"@type": "Question", "name": "歌ってみた・弾き語り動画の音割れを防げますか？",
+     "acceptedAnswer": {"@type": "Answer", "text": "「音割れを防ぐ」で大きな音のピークを自動で抑えます。書き出し時は投稿先に合わせて音量をそろえ、リミッターで割れないようにします。"}},
+    {"@type": "Question", "name": "動画にリバーブ（エコー）をかけられますか？",
+     "acceptedAnswer": {"@type": "Answer", "text": "Room / Chamber / Hall / Plate / Cathedral の 14 種類のリバーブと、ディレイを使えます。"}},
+    {"@type": "Question", "name": "別に録音した音声を動画に重ねられますか？",
+     "acceptedAnswer": {"@type": "Answer", "text": "WAV / M4A / MP3 などの音声を最大 3 つまで追加でき、波形で位置を自動で合わせられます。"}},
+    {"@type": "Question", "name": "料金はかかりますか？",
+     "acceptedAnswer": {"@type": "Answer", "text": "無料です。アカウント登録も不要で、広告もありません。"}},
+    {"@type": "Question", "name": "動画がどこかにアップロードされることはありますか？",
+     "acceptedAnswer": {"@type": "Answer", "text": "ありません。処理はすべて iPhone の中で行い、動画や音声を外部に送信しません。"}}
+  ]
+}
+</script>
 </head>
 <body>
-<main>
-  <p class="logo">sona</p>
-  <h1>演奏動画の音を整えるアプリ</h1>
-  <p class="lead">スマホで撮った演奏動画の音を、EQ・コンプレッサー・リバーブ・ノイズ軽減で整えて書き出す iPhone アプリです。</p>
-  <ul>
-    <li><a href="support.html">サポート</a></li>
-    <li><a href="privacy.html">プライバシーポリシー</a></li>
-    <li><a href="support-en.html">Support (English)</a></li>
-    <li><a href="privacy-en.html">Privacy Policy (English)</a></li>
-  </ul>
+<main class="lp">
+  <header class="hero">
+    <img class="app-icon" src="img/icon.png" width="88" height="88" alt="sona のアイコン">
+    <p class="logo">sona</p>
+    <h1>iPhone で撮った演奏動画の音を、<br>投稿できる音に。</h1>
+    <p class="lead">弾いてみた・歌ってみた・弾き語りの動画の音を、ノイズ除去・EQ・コンプレッサー・リバーブで整えて、YouTube / Instagram / TikTok 向けの音量で書き出す iPhone アプリです。パソコンも音楽ソフトもいりません。</p>
+    <p><a class="store" href="https://apps.apple.com/jp/app/id6834626508">App Store で無料ダウンロード</a></p>
+    <p class="meta">無料・広告なし・アカウント登録なし／iPhone（iOS 18.0 以降）／日本語・English</p>
+    <p class="lang"><a href="en.html" hreflang="en">English</a></p>
+  </header>
+
+  <section>
+    <h2>こんな悩みに</h2>
+    <ul class="checks">
+      <li>部屋で撮った演奏動画に、エアコンや冷蔵庫の「サー」「ブーン」という音が入る</li>
+      <li>iPhone のマイクで録ると、ギターや声が細い・こもる・キンキンする</li>
+      <li>サビで声が大きくなると音が割れる</li>
+      <li>SNS に上げると、ほかの投稿より音が小さく聞こえる</li>
+      <li>音を整えたいけれど、パソコンの編集ソフトは使っていない</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>使い方（3 ステップ）</h2>
+    <ol class="steps">
+      <li><strong>動画を読み込む</strong><br>写真ライブラリかファイルから、音の入った動画を選びます。</li>
+      <li><strong>音を整える</strong><br>「ノイズを軽減」で雑音を減らし、「音を整える」でプリセットを選ぶか、EQ・コンプレッサー・リバーブを調整します。プレビューを長押しすると元の音と聴き比べられます。</li>
+      <li><strong>書き出す</strong><br>投稿先（YouTube / Instagram / TikTok）を選ぶと、その投稿先に合う音量にそろえて書き出します。写真に保存するか、そのまま共有できます。</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>できること</h2>
+    <div class="shots">
+      <img src="img/ja-02-noise.jpg" width="415" height="900" loading="lazy" alt="ノイズを軽減する画面">
+      <img src="img/ja-03-eq.jpg" width="415" height="900" loading="lazy" alt="EQ で音のバランスを調整する画面">
+      <img src="img/ja-06-export.jpg" width="415" height="900" loading="lazy" alt="投稿先に合わせて書き出す画面">
+    </div>
+    <h3>ノイズを軽減</h3>
+    <p>エアコンや部屋の雑音、電源の 50 / 60 Hz のハム音を減らします。</p>
+    <h3>音を整える</h3>
+    <p>5 バンドのイコライザー（グラフをドラッグ）、コンプレッサー（ボーカル / アコースティック / パンチなどのプリセット）、14 種類のリバーブ（Room / Chamber / Hall / Plate / Cathedral）、ディレイ。</p>
+    <h3>音割れを防ぐ</h3>
+    <p>大きな音のピークを自動で抑えます。</p>
+    <h3>別録りの音声を重ねる</h3>
+    <p>WAV / M4A / MP3 などを最大 3 つまで追加。波形で位置を自動で合わせます。</p>
+    <h3>映像の雰囲気</h3>
+    <p>Vivid / Cinema / Stage など 13 種類のフィルターと色調整。トリミングもできます。</p>
+    <h3>投稿先に合わせて書き出し</h3>
+    <p>YouTube / Instagram / TikTok 向けの音量にそろえて書き出します。</p>
+  </section>
+
+  <section>
+    <h2>よくある質問</h2>
+    <h3>iPhone で撮った弾いてみた動画の音を良くするには？</h3>
+    <p>sona で動画を読み込み、「ノイズを軽減」で雑音を減らし、「音を整える」で EQ・コンプレッサー・リバーブを調整してから、投稿先を選んで書き出します。パソコンや音楽ソフトは不要です。</p>
+    <h3>エアコンの音やハム音（ブーン音）は消せますか？</h3>
+    <p>一定の雑音と、電源の 50 / 60 Hz のハム音を減らせます。強さはスライダーで調整できます。</p>
+    <h3>歌ってみた・弾き語り動画の音割れを防げますか？</h3>
+    <p>大きな音のピークを自動で抑え、書き出し時は投稿先に合わせて音量をそろえます。</p>
+    <h3>リバーブ（エコー）はかけられますか？</h3>
+    <p>14 種類のリバーブとディレイを使えます。</p>
+    <h3>料金はかかりますか？</h3>
+    <p>無料です。アカウント登録も不要で、広告もありません。</p>
+    <h3>動画はアップロードされますか？</h3>
+    <p>されません。処理はすべて iPhone の中で行います。</p>
+    <h3>iPad や Android で使えますか？</h3>
+    <p>現在は iPhone（iOS 18.0 以降）向けです。</p>
+  </section>
+
+  <p class="cta"><a class="store" href="https://apps.apple.com/jp/app/id6834626508">App Store で無料ダウンロード</a></p>
+
+  <footer class="footer">
+    <a href="support.html">サポート</a> ・ <a href="privacy.html">プライバシーポリシー</a> ・ <a href="en.html" hreflang="en">English</a>
+  </footer>
 </main>
 </body>
 </html>

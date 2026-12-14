@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://atsuki02.github.io/sona-support/sitemap.xml
