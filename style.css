@@ -79,3 +79,10 @@ a { color: var(--accent); }
 }
 .shots img { width: 100%; height: auto; border-radius: 12px; }
 .cta { text-align: center; margin-top: 40px; }
+
+/* Guides */
+.guide h1 { font-size: 26px; line-height: 1.5; margin: 12px 0 16px; text-wrap: balance; }
+.crumb { font-size: 14px; margin: 0; }
+.answer { padding: 16px 18px; border-radius: 14px; background: var(--card); }
+.guide table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.guide th, .guide td { padding: 8px 10px 8px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
